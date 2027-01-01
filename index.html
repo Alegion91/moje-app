@@ -2,7 +2,7 @@
 <html lang="cs">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#f6f7f4">
   <link rel="icon" href="data:,">
   <title>Deník práce · osobní přehled</title>
@@ -17,10 +17,11 @@
       <div class="sidebar-bottom"><div class="storage-note" id="storageStatus"><span class="status-dot"></span><span>Cloud databáze<br>připravuji…</span></div><div class="user-chip"><span class="avatar">P</span><span>Osobní účet<small>Váš pracovní prostor</small></span></div></div>
     </aside>
     <main class="main-area">
-      <header class="topbar"><div class="mobile-brand"><span class="brand-mark">d.</span> deník práce</div><div class="breadcrumbs" id="breadcrumbs">Osobní prostor <span>/</span> Domů</div><div class="top-actions"><span class="today-label" id="todayLabel"></span><button class="button small hidden" id="signOut">Odhlásit</button><button class="button primary small" id="topNewProject">＋ <span>Nový projekt</span></button></div></header>
+      <header class="topbar"><div class="mobile-brand"><button class="mobile-menu-button" id="mobileMenu" aria-label="Otevřít navigační menu" aria-expanded="false">☰</button><span class="brand-mark">d.</span> deník práce</div><div class="breadcrumbs" id="breadcrumbs">Osobní prostor <span>/</span> Domů</div><div class="top-actions"><span class="today-label" id="todayLabel"></span><button class="button small hidden" id="signOut">Odhlásit</button><button class="button primary small" id="topNewProject">＋ <span>Nový projekt</span></button></div></header>
       <div id="view" class="view" aria-live="polite"></div>
     </main>
   </div>
+  <button class="sidebar-scrim" id="sidebarScrim" aria-label="Zavřít navigační menu" tabindex="-1"></button>
   <div id="modalRoot"></div>
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
   <script src="supabase-config.js"></script>
