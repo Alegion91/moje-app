@@ -1,0 +1,75 @@
+Vytvoř základ osobní aplikace pro každodenní používání. Nejdřív prozkoumej stávající projekt a drž se jeho technologií a stylu. Pokud je projekt prázdný, zvol jednoduchý moderní webový stack a popiš stručně, co jsi zvolil.
+
+Aplikace má být přehledná, responzivní a připravená na postupné přidávání dalších modulů.
+
+## Navigace
+Vytvoř hlavní navigaci s položkami:
+- Domů
+- Projekty / práce
+
+## Domovská stránka
+Navrhni užitečný výchozí přehled pro každodenní použití:
+- dnešní úkoly a blížící se termíny
+- rychlé akce pro vytvoření projektu nebo úkolu
+- naposledy otevřené projekty
+- případně jednoduchá osobní poznámka dne
+
+Pokud zatím nejsou žádná data, zobraz přívětivý prázdný stav s jasnou výzvou k vytvoření prvního projektu.
+
+## Projekty / práce
+Uživatel musí mít možnost:
+- zobrazit seznam projektů
+- vytvořit nový projekt
+- upravit existující projekt
+- smazat projekt s potvrzením
+- archivovat projekt, pokud to dobře zapadá do návrhu
+
+Každý projekt má mít alespoň:
+- název
+- popis
+- stav
+- termín
+- datum vytvoření nebo poslední změny
+
+## Detail projektu
+Po otevření projektu zobraz jeho sekce:
+- Základní informace
+- Postup práce: úkoly a milníky
+- Nákupní seznam / materiál
+- Fotky a přílohy
+- možnost přidávat další sekce podle potřeby
+
+Navrhni strukturu tak, aby šlo později přidat další moduly bez přepisování celé aplikace. Pro první verzi stačí funkční základ a jednoduché ukládání dat; pokud projekt už obsahuje databázi nebo backend, využij existující řešení. Nevymýšlej externí služby ani nepřidávej zbytečné závislosti bez důvodu.
+
+## Kvalita a dokončení
+- Zachovej přístupnost, srozumitelné popisky a dobré chování na mobilu.
+- Přidej vhodné prázdné, načítací a chybové stavy.
+- Ověř aplikaci způsobem odpovídajícím projektu a oprav případné problémy.
+- Na závěr stručně shrň vytvořené části, použité úložiště dat a jak aplikaci spustit.
+
+## Materiál a nákupní seznam
+
+V každém projektu vytvoř sekci Materiál, kde půjde evidovat a postupně odškrtávat položky k nákupu.
+
+Uživatel může položky přidat:
+- ručně přímo v aplikaci
+- vložením nebo odesláním textového seznamu, například poznámky napsané v telefonu
+- nahráním fotografie seznamu napsaného na papíře
+
+Při zpracování textu nebo fotografie seznamu se pokus seznam převést na jednotlivé položky. Před uložením ukaž rozpoznané položky uživateli, aby je mohl opravit, doplnit nebo odstranit. U každé položky eviduj alespoň název, množství, jednotku, stav (koupit / koupeno) a volitelnou poznámku. Položky musí jít postupně odškrtávat.
+
+## Účtenky
+
+V detailu projektu umožni nahrát nebo vyfotit účtenku. Z obrázku se pokus rozpoznat a uložit:
+- obchod nebo dodavatele
+- místo nákupu, pokud je na účtence uvedené
+- datum
+- nakoupené položky a jejich ceny, pokud je lze přečíst
+- celkovou částku
+- původní fotografii účtenky
+
+Rozpoznané údaje před uložením zobraz ke kontrole a umožni je opravit. Nejasné nebo chybějící údaje označ jako neověřené; nic si nevymýšlej. Uloženou účtenku přiřaď k projektu a zpřístupni ji v jeho sekci Materiál nebo Účtenky.
+
+## Import přes chat nebo telefon
+
+Navrhni způsob, jak dostat do aplikace text seznamu nebo fotografii z telefonu. Pokud projekt už obsahuje chat, API nebo jinou vhodnou integraci, navazuj na ni. Jinak nejdřív vytvoř jednoduchou bezpečnou možnost importu přímo v aplikaci, například vložení textu a nahrání fotografie. Vnější chatovou službu ani automatické napojení nepředstírej, pokud není skutečně nakonfigurované.

@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f7f4">
+  <link rel="icon" href="data:,">
+  <title>Deník práce · osobní přehled</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" aria-label="Hlavní navigace">
+      <a class="brand" href="#home" aria-label="Deník práce, domů"><span class="brand-mark">d.</span><span>deník práce<small>osobní prostor</small></span></a>
+      <div class="nav-label">PRACOVNÍ PROSTOR</div>
+      <nav><a href="#home" data-nav="home" class="nav-link active"><span class="nav-icon">⌂</span>Domů</a><a href="#projects" data-nav="projects" class="nav-link"><span class="nav-icon">▤</span>Projekty / práce</a><a href="#tasks" data-nav="tasks" class="nav-link"><span class="nav-icon">☑</span>Moje úkoly</a><a href="#calculator" data-nav="calculator" class="nav-link"><span class="nav-icon">∑</span>Kalkulačka</a></nav>
+      <div class="sidebar-bottom"><div class="storage-note" id="storageStatus"><span class="status-dot"></span><span>Cloud databáze<br>připravuji…</span></div><div class="user-chip"><span class="avatar">P</span><span>Osobní účet<small>Váš pracovní prostor</small></span></div></div>
+    </aside>
+    <main class="main-area">
+      <header class="topbar"><div class="mobile-brand"><span class="brand-mark">d.</span> deník práce</div><div class="breadcrumbs" id="breadcrumbs">Osobní prostor <span>/</span> Domů</div><div class="top-actions"><span class="today-label" id="todayLabel"></span><button class="button small hidden" id="signOut">Odhlásit</button><button class="button primary small" id="topNewProject">＋ <span>Nový projekt</span></button></div></header>
+      <div id="view" class="view" aria-live="polite"></div>
+    </main>
+  </div>
+  <div id="modalRoot"></div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="supabase-config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
